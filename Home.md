@@ -37,6 +37,6 @@ pode-se "misturar" símbolos diferentes na mesma lista, mas o mais "comum" é us
 3. Batatas 
    1. cozidos
    1. crus
-   1. qqq
+   1. mole
    1. proba
 
