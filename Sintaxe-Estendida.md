@@ -34,4 +34,4 @@ escrevendo o nome dop emoji entre :
 > [!WARNING]
 > Uma nota de aviso
 
-[Ligação a página ordenada,[] antes do texto
+[Ligação a página da Sintaxe](Sintaxe-Básica)
