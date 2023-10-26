@@ -80,4 +80,11 @@ O link para a [Universidade do Algarve][ualg], ou para o [Github][1], ou para [g
 [google]: https://google.com
 [1]: https://github.com
 
+[voltar ao inicio](#a-sintaxe-b%C3%A1sica-do-markdown)
+
 ## Imagens
+
+Imagens é como se fossem links, para com um ! no inicio
+
+![](https://maiseducativa.com/wp-content/uploads/2021/07/llll.png)
+
