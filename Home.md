@@ -40,3 +40,44 @@ pode-se "misturar" símbolos diferentes na mesma lista, mas o mais "comum" é us
    1. mole
    1. proba
 
+## Formatação
+
+* _itálico_, escrevendo o texto entre dois _
+* **negrito**, utilizando dois** no inicio e dois ** no fim
+* ~~rasurado~~, é obtido com dois ~~ no inicio e dois ~~ no fim
+* ``fonte monoespaçada``
+
+## Criação do texto
+
+>To be or not to be
+>
+>--william shakespear
+
+## código 
+
+Caso queiram escreveer im "bocado" de codigo na mesma linha `print ("hello World!").
+
+Se for nessesario uma listagem de codigo, deve-se usar tyres`
+
+```python
+if __name__ == '__main__':
+    print(hello World!")
+
+  a=0
+  x = 0
+```
+## Links
+
+* [UAlg](https://www.ualg.pt)
+* um link para o ficheiro[README](../blob/main/README.md) no mesmo repositório
+*link para outra pagina do mesmo wiki: **TODO**
+
+### Links de referencia 
+
+O link para a [ Universidade do algarve][ualg], ou para o [Github][1], ou para [google].
+
+[ualg]: https://www.ualg.pt
+[google] https://google.com
+[1]: https://github.com
+
+#imagens
