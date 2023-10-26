@@ -74,10 +74,10 @@ if __name__ == '__main__':
 
 ### Links de referencia 
 
-O link para a [ Universidade do algarve][ualg], ou para o [Github][1], ou para [google].
+O link para a [Universidade do Algarve][ualg], ou para o [Github][1], ou para [google].
 
 [ualg]: https://www.ualg.pt
-[google] https://google.com
+[google]: https://google.com
 [1]: https://github.com
 
-#imagens
+## Imagens
