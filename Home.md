@@ -18,8 +18,8 @@ em branco
 
 podem ser criadas utilizando um *. +,-
 
-*item 1
-*item 2
+* item 1
+* item 2
 
 pode-se "misturar" símbolos diferentes na mesma lista, mas o mais "comum" é usar símbolos diferentes para níveis diferentes
 
