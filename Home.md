@@ -55,9 +55,9 @@ pode-se "misturar" símbolos diferentes na mesma lista, mas o mais "comum" é us
 
 ## código 
 
-Caso queiram escreveer im "bocado" de codigo na mesma linha `print ("hello World!").
+Caso queiram escrever em "bocado" de código na mesma linha `print ("hello World!").
 
-Se for nessesario uma listagem de codigo, deve-se usar tyres`
+Se for necessário uma listagem de código, deve-se usar três`
 
 ```python
 if __name__ == '__main__':
@@ -88,3 +88,16 @@ Imagens é como se fossem links, para com um ! no inicio
 
 ![](https://maiseducativa.com/wp-content/uploads/2021/07/llll.png)
 
+## Listas de tarefas
+- [x] Imagens
+
+
+
+> [!NOTE]
+> Recorra as informações.
+
+> [!IMPORTANT]
+> Ler cada documento e inspecionar cada um deles.
+
+>[!WARNING]
+> Não editar informações sim autorização previa. 
